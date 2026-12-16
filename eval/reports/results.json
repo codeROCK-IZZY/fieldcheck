@@ -1,0 +1,35 @@
+{
+  "fieldcheck": {
+    "sessions": 500,
+    "converged": 500,
+    "fields": 13804,
+    "lostFieldEdits": 0,
+    "sessionsLosingEdits": 0,
+    "comments": 5131,
+    "duplicateComments": 0,
+    "missingComments": 0,
+    "conflictsFlagged": 3257
+  },
+  "ops, no idempotency": {
+    "sessions": 500,
+    "converged": 500,
+    "fields": 13782,
+    "lostFieldEdits": 0,
+    "sessionsLosingEdits": 0,
+    "comments": 5110,
+    "duplicateComments": 843,
+    "missingComments": 0,
+    "conflictsFlagged": 3457
+  },
+  "whole record, last save wins": {
+    "sessions": 500,
+    "converged": 500,
+    "fields": 13853,
+    "lostFieldEdits": 8746,
+    "sessionsLosingEdits": 500,
+    "comments": 5064,
+    "duplicateComments": 0,
+    "missingComments": 3414,
+    "conflictsFlagged": 0
+  }
+}
